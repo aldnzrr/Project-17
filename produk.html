@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>(function(d){d.classList.add("is-booting","is-text-reveal-enabled");try{if(sessionStorage.getItem("rb-tr")==="panel")d.classList.add("tr-in");}catch(e){}})(document.documentElement)</script>
+  <title>Produk | Ruma Buah</title>
+  <meta name="description" content="Varian minuman buah alami Ruma Buah.">
+  <meta name="theme-color" content="#fdf3eb">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="product">
+  <a class="skip-link" href="#site-main">Langsung ke konten</a>
+  <div class="site-shell">
+    <main id="site-main" class="site-main" tabindex="-1">
+      <div class="product-detail">
+        <section class="product-hero" id="productHero">
+          <div class="product-hero__stage" id="phStage">
+            <h1 class="product-hero__title" id="phTitle" data-text-reveal data-text-reveal-mode="chars" data-text-reveal-trigger="load"></h1>
+            <div class="product-hero__meta container" id="phMeta">
+              <div class="grid-12">
+                <a href="index.html" id="phCat" class="product-hero__meta-item product-hero__meta-item--left product-hero__meta-item--link" data-text-reveal data-text-reveal-mode="lines" data-text-reveal-trigger="load" data-text-reveal-delay="0.2"></a>
+                <p class="product-hero__meta-item product-hero__meta-item--right" data-text-reveal data-text-reveal-mode="lines" data-text-reveal-trigger="load" data-text-reveal-delay="0.3">Diperas di<br>Ubud – Bali</p>
+              </div>
+            </div>
+            <div class="product-hero__jar jar" id="phJar"></div>
+          </div>
+        </section>
+
+        <section class="page-intro product-detail__intro">
+          <div class="container">
+            <div class="grid-12">
+              <div class="page-intro__inner">
+                <span class="page-intro__rhombus" aria-hidden="true"></span>
+                <div class="page-intro__text rich-text" id="pIntro" data-default-text-reveal-mode="lines"></div>
+                <span class="page-intro__rhombus" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="product-meta">
+          <div class="container">
+            <div class="grid-12">
+              <div class="product-meta__inner">
+                <div class="product-meta__col">
+                  <p class="product-meta__label" data-text-reveal data-text-reveal-mode="lines">Tips penyajian</p>
+                  <p class="product-meta__value" id="pTips" data-text-reveal data-text-reveal-mode="lines"></p>
+                </div>
+                <div class="product-meta__col meta-border-left">
+                  <p class="product-meta__label" data-text-reveal data-text-reveal-mode="lines">Ukuran tersedia</p>
+                  <ul class="product-meta__weights" id="pSizes"></ul>
+                </div>
+                <div class="product-meta__col">
+                  <p class="product-meta__label" data-text-reveal data-text-reveal-mode="lines">Masa simpan</p>
+                  <p class="product-meta__value" id="pShelf" data-text-reveal data-text-reveal-mode="lines"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="photo-slider" id="photoSlider" data-header-light>
+          <p class="visually-hidden">Gunakan tombol panah kiri dan kanan untuk melihat foto.</p>
+          <div class="photo-slider__track" id="photoTrack" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Galeri foto"></div>
+        </section>
+
+        <section class="other-products">
+          <div class="container">
+            <div class="grid-12">
+              <h2 class="other-products__title" data-text-reveal data-text-reveal-mode="chars">Varian lainnya</h2>
+            </div>
+          </div>
+          <div id="otherSlider"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/matter.min.js"></script>
+  <script type="module" src="js/jar.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
